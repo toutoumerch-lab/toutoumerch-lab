@@ -1,125 +1,141 @@
-<h1 align="center">Hi, I'm Nourelhouda Abdellaoui 👋</h1>
+# Nourelhouda Abdellaoui
 
-<h3 align="center">Full-Stack Software Engineer · React.js · Node.js · Next.js · PostgreSQL</h3>
+**Full-Stack Software Engineer** — React · Next.js · Node.js · TypeScript · PostgreSQL
 
-<p align="center">
-  <a href="https://nourelhouda-abdellaoui.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-nourelhouda--abdellaoui.vercel.app-black?style=for-the-badge&logo=vercel" />
-  </a>
-  <a href="mailto:nourelhouda.abdellaoui2023@gmail.com">
-    <img src="https://img.shields.io/badge/Email-nourelhouda.abdellaoui2023@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Tunisia-green?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20to-Full--time%20%26%20Freelance-blue?style=for-the-badge" />
-</p>
+Computer Science Engineer (ENIS Sfax), based in Tunisia. I build and ship complete
+web applications — schema through deployment — and I've spent most of the last three
+years on systems where the details matter: money handled in integers, receipts that
+can't skip a number, auth that fails closed.
 
----
+Currently building an LMS for a training centre in Kasserine and a prop-firm risk
+tracker for futures traders.
 
-## About Me
-
-I'm a **Computer Science Engineer** graduated from the **National Engineering School of Sfax (ENIS)** with **3+ years of experience** building modern, production-ready full-stack web applications.
-
-I specialize in **React.js**, **Node.js**, **Express.js**, and **PostgreSQL** — and I love transforming complex business requirements into scalable, secure, and high-performance software. I've delivered complete platforms end-to-end, from UI/UX design through backend architecture to deployment.
-
-In addition to development, I have a background in **UI/UX design** using Adobe Illustrator and Figma, which helps me build intuitive, user-friendly interfaces.
+📍 Tunisia · 🌐 [Portfolio](https://nourelhouda-abdellaoui.vercel.app) ·
+✉️ [nourelhouda.abdellaoui2023@gmail.com](mailto:nourelhouda.abdellaoui2023@gmail.com)
+· Open to full-time and freelance work
 
 ---
 
-## 🛠️ Tech Stack
+## What I work with
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+Everything here appears in the repositories below or in client work I've shipped.
 
-**Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
+| | |
+|---|---|
+| **Languages** | TypeScript, JavaScript (ES2024), SQL, HTML, CSS |
+| **Frontend** | React 18/19, Next.js 15 (App Router, Server Components, Server Actions), Vite, Tailwind CSS v3/v4, shadcn/ui, Radix UI, TanStack Query, react-hook-form, Framer Motion, Recharts |
+| **Backend** | Node.js, Express 4/5, REST API design, JWT and cookie sessions, Better Auth, bcrypt, Zod validation, multer uploads, rate limiting, helmet |
+| **Databases** | PostgreSQL 16, Prisma, raw SQL and migrations, schema design, indexing, transactions |
+| **Testing** | Vitest (unit and integration), Testing Library, Playwright |
+| **DevOps** | Docker, docker compose, GitHub Actions, nginx, PM2, VPS deployment, Vercel, Render |
+| **Integrations** | OpenAI, Twilio Verify, Resend, Cloudinary, Bunny Stream (signed URLs), Tawk.to |
+| **Also** | next-intl (French / Arabic RTL / English), Figma, Adobe Illustrator |
 
-**DevOps & Tools**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonaws&logoColor=white)
+## How I build
 
-**Design**
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=flat&logo=adobeillustrator&logoColor=white)
-
----
-
-## 💼 Experience
-
-| Role | Company | Period |
-|------|---------|--------|
-| **Software Engineer** (Freelance) | Robert Trades Futures | 2026 |
-| **Software Engineer** (Part-time / Hybrid) | AL Idhafa | Jan 2023 – 2026 |
-| **Backend Developer** (Internship) | Neuroleap Corporation (US Startup) | Feb – Aug 2023 |
-| **Blockchain Developer** (Internship) | REGIM Lab | Jul – Aug 2022 |
-| **Full-Stack Developer** (Internship) | Olinky | Jul – Aug 2021 |
+- **Business logic doesn't live in HTTP handlers.** Services are plain functions
+  taking a database client — no request objects, no framework imports — so they're
+  testable without a server and portable if the transport changes.
+- **Money is never a float.** Integer minor units, transactional writes, derived
+  balances instead of a column that drifts.
+- **Fail closed.** Missing configuration should stop a deploy, not silently fall
+  back to a default secret.
+- **Types earn their keep.** Typing an API client is worth it when it surfaces the
+  three fields the UI was reading that the server never sent.
+- **Test what would actually hurt** — the payment path, the token verifier — rather
+  than chasing a coverage number.
 
 ---
 
-## 🚀 Featured Projects
-
-### [TradeOS](https://github.com/toutoumerch-lab/tradeos)
-The Trading Operating System — a full-stack platform for discovering, comparing, and reviewing proprietary trading firms.
-`React` `Node.js` `Express` `Prisma` `PostgreSQL` `JWT`
+## Selected work
 
 ### [PropTrade Tracker](https://github.com/toutoumerch-lab/proptrade-tracker)
-A specialized trading journal for futures prop traders — track performance, drawdown, and evaluation rules across multiple prop firms.
-`React` `TypeScript` `TanStack Query` `PostgreSQL` `Recharts`
+`React` `TypeScript` `Express` `Prisma` `PostgreSQL` `Docker` `Vitest`
 
-### [Polyxos](https://github.com/toutoumerch-lab/polyxos) · [Live Demo](https://polyxos-two.vercel.app)
-Animated agency website with 3D X logo, starfield background, Cloudinary media management, and a full admin CMS.
-`React` `TypeScript` `Express` `PostgreSQL` `Cloudinary` `Vercel`
+Risk tracker for futures traders running several prop-firm accounts at once. Each
+account carries a daily-loss limit and a total-drawdown limit; breach either and the
+account is gone.
 
-### [Portfolio](https://github.com/toutoumerch-lab/portfolio) · [Live Demo](https://nourelhouda-abdellaoui.vercel.app)
-Personal developer portfolio with Next.js 15 App Router, admin dashboard, and Tawk.to live chat.
-`Next.js 15` `React 19` `TypeScript` `Tailwind CSS v4` `Render`
+The prop-firm rules live in a pure domain module — no Prisma, no Express — covering
+drawdown thresholds, the daily rule breaching independently of the total, peak-to-trough
+max drawdown, and profit factor when there are no losing trades. **47 tests**, none
+needing a database. Multi-stage Dockerfile, GitHub Actions, typed API client.
 
-### [Trading Education Platform](https://github.com/toutoumerch-lab/trading-education-platform)
-Full marketing landing page for a trading education service with 12 custom sections and an Express + PostgreSQL backend.
-`React 19` `Vite` `Node.js` `PostgreSQL`
+### [TradeOS](https://github.com/toutoumerch-lab/tradeos)
+`Node.js` `Express` `Prisma` `PostgreSQL` `JWT`
+
+Directory and comparison platform for proprietary trading firms. Modular backend —
+config, middleware (auth, validation, rate limiting, error handling), models and
+feature modules — with SQL migrations and a seeded firm dataset.
+
+### [Polyxos](https://github.com/toutoumerch-lab/polyxos) · [Live](https://polyxos-two.vercel.app)
+`React` `TypeScript` `Express` `PostgreSQL` `Cloudinary`
+
+Agency site with a full admin CMS — portfolio, services, technologies and brand
+settings all editable, media through Cloudinary, analytics and contact capture behind
+an Express + PostgreSQL API.
+
+### [Developer Portfolio](https://github.com/toutoumerch-lab/portfolio) · [Live](https://nourelhouda-abdellaoui.vercel.app)
+`Next.js 15` `React 19` `TypeScript` `Tailwind v4` `Prisma`
+
+Portfolio with a content-managed admin dashboard: projects, experience, skills,
+education, blog and testimonials, cookie-based admin auth, and a contact form with
+rate limiting.
+
+### AI Academy · *private — client work*
+`Next.js 15` `TypeScript` `Prisma` `PostgreSQL` `Better Auth` `next-intl`
+
+LMS for a training centre in Kasserine, built around constraints most course platforms
+don't have: enrolments are paid **in cash at a front desk**, parents often have **no
+email address**, and the launch cohort is **children aged 6–8** who can't be given a
+password.
+
+So: phone is the primary identifier, children sign in with a class code and a 4-digit
+hashed PIN against a profile rather than an account, and cash is first-class in the
+schema. Amounts are integer millimes. Receipt numbers must be gapless for Tunisian
+bookkeeping, so a per-centre counter is incremented *inside* the payment transaction —
+a rolled-back payment rolls its number back too. Balances are derived, never stored.
+Trilingual French / Arabic (RTL) / English, built bidirectional from the first
+component. 21 Prisma models; integration tests run against real PostgreSQL because
+what they check — rollback, concurrent receipt allocation, capacity races — is exactly
+what a mocked client would assert into existence.
+
+### Robert Trades · *private — client work*
+`React 19` `Express 5` `PostgreSQL` `OpenAI` `Twilio` `nginx` `PM2`
+
+Futures-education platform and prop-firm directory, shipped and running on a VPS.
+Course sales and enrolment, progress tracking, revenue and traffic reporting, an admin
+dashboard over fifteen resources, phone verification through Twilio Verify, and an
+OpenAI-backed support assistant on Tawk.to webhooks with a rolling conversation
+memory. Deployed behind nginx under PM2.
 
 ---
 
-## 🎓 Education
+## Experience
 
-**Computer Science Engineer** — National Engineering School of Sfax (ENIS) · 2020–2023
-Specialization: Software Engineering
+| Role | Organisation | Period |
+|---|---|---|
+| Software Engineer *(freelance)* | Robert Trades Futures | 2026 |
+| Software Engineer *(part-time, hybrid)* | AL Idhafa | Jan 2023 – 2026 |
+| Backend Developer *(internship)* | Neuroleap Corporation | Feb – Aug 2023 |
+| Blockchain Developer *(internship)* | REGIM Lab | Jul – Aug 2022 |
+| Full-Stack Developer *(internship)* | Olinky | Jul – Aug 2021 |
 
----
+**Computer Science Engineer** — National Engineering School of Sfax (ENIS), 2020–2023
+Specialisation: Software Engineering
 
-## 🏆 Certifications
-
-- Claude 101 — Anthropic (2026)
-- 1 Million Prompters Engineer — Dubai Universal Blueprint for AI (2026)
-- AI for Business Professionals — HP (2026)
-- Cybersecurity Awareness Introduction — HP (2026)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=toutoumerch-lab&show_icons=true&theme=dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=toutoumerch-lab&layout=compact&theme=dark&hide_border=true" height="165" />
-</p>
+**Certifications** — Claude 101 (Anthropic, 2026) · 1 Million Prompters Engineer
+(Dubai Universal Blueprint for AI, 2026) · AI for Business Professionals (HP, 2026) ·
+Cybersecurity Awareness (HP, 2026)
 
 ---
 
-## 📬 Let's Connect
+## Currently
 
-I'm currently **open to full-time roles, freelance projects, and consulting opportunities**.
+Deepening the testing and infrastructure side — integration testing against real
+databases in CI, container builds, and observability. Next up: typed end-to-end
+contracts between client and server, and moving session handling off `localStorage`
+and onto `httpOnly` cookies across my projects.
 
-- 🌐 **Portfolio:** [nourelhouda-abdellaoui.vercel.app](https://nourelhouda-abdellaoui.vercel.app)
-- 📧 **Email:** [nourelhouda.abdellaoui2023@gmail.com](mailto:nourelhouda.abdellaoui2023@gmail.com)
-- 📍 **Location:** Tunisia
-
----
-
-<p align="center"><i>Building the future, one line at a time. 🚀</i></p>
+**Reach me:** [email](mailto:nourelhouda.abdellaoui2023@gmail.com) ·
+[portfolio](https://nourelhouda-abdellaoui.vercel.app)

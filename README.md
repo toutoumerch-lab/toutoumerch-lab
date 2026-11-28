@@ -1,125 +1,76 @@
-<h1 align="center">Hi, I'm Nourelhouda Abdellaoui 👋</h1>
+<h1 align="center">Nourelhouda Abdellaoui</h1>
 
-<h3 align="center">Full-Stack Software Engineer · React.js · Node.js · Next.js · PostgreSQL</h3>
+<h3 align="center">Software & AI Engineer · TypeScript · React · Node.js · PostgreSQL · RAG / LLM systems</h3>
 
 <p align="center">
-  <a href="https://nourelhouda-abdellaoui.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-nourelhouda--abdellaoui.vercel.app-black?style=for-the-badge&logo=vercel" />
-  </a>
-  <a href="mailto:nourelhouda.abdellaoui2023@gmail.com">
-    <img src="https://img.shields.io/badge/Email-nourelhouda.abdellaoui2023@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Tunisia-green?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20to-Full--time%20%26%20Freelance-blue?style=for-the-badge" />
+  <a href="mailto:nourelhouda.abdellaoui2023@gmail.com"><img src="https://img.shields.io/badge/Email-nourelhouda.abdellaoui2023%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/abdellaoui-no"><img src="https://img.shields.io/badge/LinkedIn-abdellaoui--no-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Tunisia%20(UTC%2B1)-2ea44f?style=flat-square" />
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20full--time%20%26%20contract-1f6feb?style=flat-square" />
 </p>
 
 ---
 
-## About Me
+I build production web applications end to end — database schema, API, UI, deployment — and, more recently, **LLM features that can be trusted**: retrieval-augmented generation where every claim is tied to a source passage and checked in code, not just prompted for.
 
-I'm a **Computer Science Engineer** graduated from the **National Engineering School of Sfax (ENIS)** with **3+ years of experience** building modern, production-ready full-stack web applications.
-
-I specialize in **React.js**, **Node.js**, **Express.js**, and **PostgreSQL** — and I love transforming complex business requirements into scalable, secure, and high-performance software. I've delivered complete platforms end-to-end, from UI/UX design through backend architecture to deployment.
-
-In addition to development, I have a background in **UI/UX design** using Adobe Illustrator and Figma, which helps me build intuitive, user-friendly interfaces.
+- **3+ years** of full-stack work; Computer Science Engineering degree from **ENIS** (EUR-ACE accredited).
+- **Sole engineer of [idhafa.com](https://idhafa.com)**, a live platform matching certified trainers with training organizations in Tunisia — React dashboards, Node.js/Express REST APIs, JWT + role-based access control, PostgreSQL functions, Linux VPS + Nginx.
+- Shipped a **trading-education platform for a US client in 6 weeks**, solo: UI/UX, React, Node.js/Express, PostgreSQL, auth and CMS.
+- Comfortable working **async, in English, French and Arabic**, with overlap across European and US East Coast hours.
 
 ---
 
-## 🛠️ Tech Stack
+## ⭐ Featured work
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+### [askdocs](https://github.com/toutoumerch-lab/askdocs) — document Q&A that proves its citations
+A question-answering API over your own documents where **every claim carries a citation to the passage it came from**. Citation markers emitted by the model are resolved against the passages it was actually given; a citation to a source that was never retrieved is reported to the caller instead of being shown as real.
+`TypeScript (strict)` `Express` `PostgreSQL + pgvector` `Claude API` `Docker` `Vitest`
 
-**Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
+### [NexusAI](https://github.com/toutoumerch-lab/nexusAI) — AI workspace with verified answers
+A full-stack AI workspace (Next.js 15 front end + API) built on the same principle: answers cite the passages they came from, and those citations are verified programmatically.
+`Next.js 15` `TypeScript` `PostgreSQL + pgvector` `Claude API` `Playwright`
 
-**DevOps & Tools**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonaws&logoColor=white)
+### [NQ Lab](https://github.com/toutoumerch-lab/AI-agent-NQ-labs) — ML research pipeline for futures markets
+A Python / scikit-learn pipeline designed around avoiding the mistakes that make backtests lie: **tests for 6 classes of data leakage**, walk-forward splitting with an embargo, triple-barrier labelling, and a property-tested risk engine.
+`Python` `scikit-learn` `pytest` `property-based testing`
 
-**Design**
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=flat&logo=adobeillustrator&logoColor=white)
+### Also built
+| Project | What it is | Stack |
+|---|---|---|
+| [TradeOS](https://github.com/toutoumerch-lab/tradeos) | Platform to discover, compare and review proprietary trading firms | React · Express · Prisma · PostgreSQL · JWT |
+| [PropTrade Tracker](https://github.com/toutoumerch-lab/proptrade-tracker) | Trading journal tracking performance, drawdown and evaluation rules across prop firms | React · TypeScript · TanStack Query · PostgreSQL · Recharts |
+| [Polyxos](https://github.com/toutoumerch-lab/polyxos) | Agency website with admin CMS and Cloudinary media pipeline | React 18 · TypeScript · Framer Motion · Express · PostgreSQL |
+| [Trading Education Platform](https://github.com/toutoumerch-lab/trading-education-platform) | Landing site + backend for a trading-education service (US client) | React 19 · Vite · Node.js · PostgreSQL |
+
+---
+
+## 🛠️ Stack
+
+**Languages:** TypeScript, JavaScript, Python, SQL (PL/pgSQL), Java
+**Front end:** React, Next.js, Tailwind CSS, Framer Motion, Vite
+**Back end:** Node.js, Express, FastAPI, REST, JWT / RBAC
+**Data:** PostgreSQL, pgvector, Prisma, Drizzle, MongoDB
+**AI:** RAG, Claude API, embeddings & vector search, citation verification, scikit-learn
+**Quality & delivery:** Vitest, Playwright, GitHub Actions, Docker, Linux VPS, Nginx, Vercel
+**Automation:** n8n
 
 ---
 
 ## 💼 Experience
 
 | Role | Company | Period |
-|------|---------|--------|
-| **Software Engineer** (Freelance) | Robert Trades Futures | 2026 |
-| **Software Engineer** (Part-time / Hybrid) | AL Idhafa | Jan 2023 – 2026 |
-| **Backend Developer** (Internship) | Neuroleap Corporation (US Startup) | Feb – Aug 2023 |
-| **Blockchain Developer** (Internship) | REGIM Lab | Jul – Aug 2022 |
-| **Full-Stack Developer** (Internship) | Olinky | Jul – Aug 2021 |
+|---|---|---|
+| Full-Stack Software Engineer | Idhafa — [idhafa.com](https://idhafa.com) | 2023 – present |
+| Freelance Full-Stack Developer | Robert Trades Futures (US client) | Feb – Mar 2026 |
+| Backend Developer Intern | Neuroleap Corporation | Feb – Aug 2023 |
+| Blockchain Developer Intern | REGIM Lab | Jul – Aug 2022 |
+| Full-Stack Developer Intern | Olinky | Jul – Aug 2021 |
+
+**Education:** Computer Science Engineering Diploma, Software Engineering — ENIS (National Engineering School of Sfax), 2020 – 2023
+
+**Certifications:** Claude 101 — Anthropic (2026) · AI for Business Professionals — HP (2026) · Cybersecurity Awareness — HP (2026) · 1 Million Prompters — Dubai Universal Blueprint for AI (2026)
 
 ---
 
-## 🚀 Featured Projects
-
-### [TradeOS](https://github.com/toutoumerch-lab/tradeos)
-The Trading Operating System — a full-stack platform for discovering, comparing, and reviewing proprietary trading firms.
-`React` `Node.js` `Express` `Prisma` `PostgreSQL` `JWT`
-
-### [PropTrade Tracker](https://github.com/toutoumerch-lab/proptrade-tracker)
-A specialized trading journal for futures prop traders — track performance, drawdown, and evaluation rules across multiple prop firms.
-`React` `TypeScript` `TanStack Query` `PostgreSQL` `Recharts`
-
-### [Polyxos](https://github.com/toutoumerch-lab/polyxos) · [Live Demo](https://polyxos-two.vercel.app)
-Animated agency website with 3D X logo, starfield background, Cloudinary media management, and a full admin CMS.
-`React` `TypeScript` `Express` `PostgreSQL` `Cloudinary` `Vercel`
-
-### [Portfolio](https://github.com/toutoumerch-lab/portfolio) · [Live Demo](https://nourelhouda-abdellaoui.vercel.app)
-Personal developer portfolio with Next.js 15 App Router, admin dashboard, and Tawk.to live chat.
-`Next.js 15` `React 19` `TypeScript` `Tailwind CSS v4` `Render`
-
-### [Trading Education Platform](https://github.com/toutoumerch-lab/trading-education-platform)
-Full marketing landing page for a trading education service with 12 custom sections and an Express + PostgreSQL backend.
-`React 19` `Vite` `Node.js` `PostgreSQL`
-
----
-
-## 🎓 Education
-
-**Computer Science Engineer** — National Engineering School of Sfax (ENIS) · 2020–2023
-Specialization: Software Engineering
-
----
-
-## 🏆 Certifications
-
-- Claude 101 — Anthropic (2026)
-- 1 Million Prompters Engineer — Dubai Universal Blueprint for AI (2026)
-- AI for Business Professionals — HP (2026)
-- Cybersecurity Awareness Introduction — HP (2026)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=toutoumerch-lab&show_icons=true&theme=dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=toutoumerch-lab&layout=compact&theme=dark&hide_border=true" height="165" />
-</p>
-
----
-
-## 📬 Let's Connect
-
-I'm currently **open to full-time roles, freelance projects, and consulting opportunities**.
-
-- 🌐 **Portfolio:** [nourelhouda-abdellaoui.vercel.app](https://nourelhouda-abdellaoui.vercel.app)
-- 📧 **Email:** [nourelhouda.abdellaoui2023@gmail.com](mailto:nourelhouda.abdellaoui2023@gmail.com)
-- 📍 **Location:** Tunisia
-
----
-
-<p align="center"><i>Building the future, one line at a time. 🚀</i></p>
+<p align="center"><b>Hiring for full-stack or AI engineering?</b> I'm available for remote full-time and contract work from January 2027.<br/>
+<a href="mailto:nourelhouda.abdellaoui2023@gmail.com">nourelhouda.abdellaoui2023@gmail.com</a></p>

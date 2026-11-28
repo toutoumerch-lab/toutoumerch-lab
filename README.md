@@ -11,7 +11,7 @@
 
 ---
 
-I build production web applications end to end — database schema, API, UI, deployment — and, more recently, **LLM features that can be trusted**: retrieval-augmented generation where every claim is tied to a source passage and checked in code, not just prompted for.
+I build production web applications end to end — database schema, API, UI, deployment — backend systems that stay correct under concurrency and failure, and **LLM features that can be trusted**: retrieval-augmented generation where every claim is tied to a source passage and checked in code, not just prompted for.
 
 - **3+ years** of full-stack work; Computer Science Engineering degree from **ENIS** (EUR-ACE accredited).
 - **Sole engineer of [idhafa.com](https://idhafa.com)**, a live platform matching certified trainers with training organizations in Tunisia — React dashboards, Node.js/Express REST APIs, JWT + role-based access control, PostgreSQL functions, Linux VPS + Nginx.
@@ -21,6 +21,10 @@ I build production web applications end to end — database schema, API, UI, dep
 ---
 
 ## ⭐ Featured work
+
+### [FlowForge](https://github.com/toutoumerch-lab/flowforge) — durable workflow engine on PostgreSQL
+Write a workflow as a plain async function; it survives crashes, retries, deploys and multi-day waits. Workers claim runs with `FOR UPDATE SKIP LOCKED`, every write carries a **fencing token** so a worker that lost its lease can never overwrite its replacement, completed steps are **journaled and replayed** instead of re-run, webhooks are **HMAC-signed and idempotent**, and lifecycle events go through a **transactional outbox**. 83 tests — the concurrency ones against a real PostgreSQL, and checked against deliberately broken code.
+`TypeScript` `Node.js` `PostgreSQL` `Fastify` `Zod` `Vitest` `Docker`
 
 ### [askdocs](https://github.com/toutoumerch-lab/askdocs) — document Q&A that proves its citations
 A question-answering API over your own documents where **every claim carries a citation to the passage it came from**. Citation markers emitted by the model are resolved against the passages it was actually given; a citation to a source that was never retrieved is reported to the caller instead of being shown as real.

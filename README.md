@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="mailto:nourelhouda.abdellaoui2023@gmail.com"><img src="https://img.shields.io/badge/Email-nourelhouda.abdellaoui2023%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/abdellaoui-no"><img src="https://img.shields.io/badge/LinkedIn-abdellaoui--no-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/abdellaoui-nourelhouda"><img src="https://img.shields.io/badge/LinkedIn-abdellaoui--nourelhouda-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Tunisia%20(UTC%2B1)-2ea44f?style=flat-square" />
   <img src="https://img.shields.io/badge/Open%20to-Remote%20full--time%20%26%20contract-1f6feb?style=flat-square" />
 </p>
